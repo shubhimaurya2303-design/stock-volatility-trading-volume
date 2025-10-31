@@ -1,0 +1,5 @@
+Suggested CV / LinkedIn bullets (pick 1–2):
+
+- Built a time-series volatility analysis on S&P 500 data using GARCH models and volume regressions; produced a concise report linking trading volume to short-term volatility drivers.
+- Implemented data cleaning, OLS regressions, and GARCH(1,1) modelling in a reproducible Jupyter notebook; prepared visual outputs and business implications for trading & risk teams.
+- Created a PowerBI/Excel summary dashboard (optional) to present volatility drivers and scenario forecasts to stakeholders.
